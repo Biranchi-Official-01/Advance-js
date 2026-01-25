@@ -103,36 +103,36 @@
 
 // ---------------
 
-function loginUser(username, cb){
-    console.log("logging in users ....");
+// function loginUser(username, cb){
+//     console.log("logging in users ....");
     
-    setTimeout(() => {
-        cb({id: 1234 , username: "Biranchi"})
-    }, 1000);
-}
-function fetchPermissions(id, cb){
-    console.log("fetching permissions .....");
+//     setTimeout(() => {
+//         cb({id: 1234 , username: "Biranchi"})
+//     }, 1000);
+// }
+// function fetchPermissions(id, cb){
+//     console.log("fetching permissions .....");
     
-    setTimeout(() => {
-        cb(["read", "write", "delete"])
-    }, 2000);
-}
-function loadDashboard(permissions,  cb){
-    console.log("loading dashboard .......");
+//     setTimeout(() => {
+//         cb(["read", "write", "delete"])
+//     }, 2000);
+// }
+// function loadDashboard(permissions,  cb){
+//     console.log("loading dashboard .......");
     
-    setTimeout(() => {
-        cb();
-    }, 2000);
-}
+//     setTimeout(() => {
+//         cb();
+//     }, 2000);
+// }
 
 
-loginUser("Biranchi", function(userdata){
-    fetchPermissions(userdata.id , function(permissions){
-        loadDashboard(permissions, function(){
-            console.log("✅✅✅✅ Dashboard Loaded Succesfull..");
-        })
-    })
-})
+// loginUser("Biranchi", function(userdata){
+//     fetchPermissions(userdata.id , function(permissions){
+//         loadDashboard(permissions, function(){
+//             console.log("✅✅✅✅ Dashboard Loaded Succesfull..");
+//         })
+//     })
+// })
 
 // ---------------
 
